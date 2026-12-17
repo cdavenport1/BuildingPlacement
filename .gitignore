@@ -1,0 +1,2 @@
+# Per-machine MSBuild settings (e.g. GameDir)
+*.user
