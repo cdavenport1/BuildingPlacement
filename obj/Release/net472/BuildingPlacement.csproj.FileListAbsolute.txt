@@ -1,8 +1,0 @@
-C:\Users\cdave\OneDrive\Desktop\BuildingPlacement\obj\Release\net472\BuildingPlacement.csproj.AssemblyReference.cache
-C:\Users\cdave\OneDrive\Desktop\BuildingPlacement\obj\Release\net472\BuildingPlacement.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\cdave\OneDrive\Desktop\BuildingPlacement\obj\Release\net472\BuildingPlacement.csproj.CoreCompileInputs.cache
-C:\Users\cdave\OneDrive\Desktop\BuildingPlacement\obj\Release\net472\BuildingPlacement.sourcelink.json
-C:\Users\cdave\OneDrive\Desktop\BuildingPlacement\bin\Release\net472\NuclearOptionBuilder.dll
-C:\Users\cdave\OneDrive\Desktop\BuildingPlacement\bin\Release\net472\NuclearOptionBuilder.pdb
-C:\Users\cdave\OneDrive\Desktop\BuildingPlacement\obj\Release\net472\NuclearOptionBuilder.dll
-C:\Users\cdave\OneDrive\Desktop\BuildingPlacement\obj\Release\net472\NuclearOptionBuilder.pdb

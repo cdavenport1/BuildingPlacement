@@ -1,2 +1,6 @@
 # Per-machine MSBuild settings (e.g. GameDir)
 *.user
+
+# Build output
+bin/
+obj/
