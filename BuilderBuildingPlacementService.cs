@@ -1022,7 +1022,7 @@ internal sealed class BuilderBuildingPlacementService
     private static bool TryFindNearbyJackknife(Vector3 buildingPosition, float radius, out Unit? jackknife)
     {
         jackknife = null;
-        Unit[] units = UnityEngine.Object.FindObjectsOfType<Unit>();
+        Unit[] units = UnityEngine.Object.FindObjectsByType<Unit>(FindObjectsSortMode.None);
         for (int i = 0; i < units.Length; i++)
         {
             Unit unit = units[i];
@@ -1074,7 +1074,7 @@ internal sealed class BuilderBuildingPlacementService
     private static bool TryFindNearbyLargeFactory(Vector3 shipPosition, float radius, out Unit? factory)
     {
         factory = null;
-        Unit[] units = UnityEngine.Object.FindObjectsOfType<Unit>();
+        Unit[] units = UnityEngine.Object.FindObjectsByType<Unit>(FindObjectsSortMode.None);
         for (int i = 0; i < units.Length; i++)
         {
             Unit unit = units[i];
@@ -1117,7 +1117,7 @@ internal sealed class BuilderBuildingPlacementService
     private static bool TryFindNearbyVehicleDepot(Vector3 vehiclePosition, float radius, out VehicleDepot? depot)
     {
         depot = null;
-        VehicleDepot[] depots = UnityEngine.Object.FindObjectsOfType<VehicleDepot>();
+        VehicleDepot[] depots = UnityEngine.Object.FindObjectsByType<VehicleDepot>(FindObjectsSortMode.None);
         for (int i = 0; i < depots.Length; i++)
         {
             VehicleDepot vehicleDepot = depots[i];

@@ -54,11 +54,11 @@ The mod organizes all placeable units into three categories:
 ## Installation
 
 1. Ensure you have **BepInEx 5.x** installed for Nuclear Option
-2. Copy `BuildingPlacement.dll` to:
+2. Download `NuclearOptionBuilder.zip` from the [latest release](https://github.com/cdavenport1/BuildingPlacement/releases/latest) and extract `NuclearOptionBuilder.dll` to:
    ```
-   Nuclear Option\BepInEx\plugins\
+   Nuclear Option\BepInEx\plugins\NuclearOptionBuilder\
    ```
-3. Copy `BuildingPlacement.pdb` to the same folder (optional, for debugging)
+3. Copy `NuclearOptionBuilder.pdb` to the same folder (optional, for debugging)
 4. Launch Nuclear Option — the mod should load automatically
 
 ## Usage
@@ -145,11 +145,26 @@ This is a .NET Framework 4.7.2 project targeting the Nuclear Option BepInEx envi
 
 ### Building from Source
 
+The build references the game's assemblies, so it needs the Nuclear Option install directory. Provide it with any of:
+
+- `-p:GameDir="..."` on the command line
+- the `NUCLEAR_OPTION_DIR` environment variable
+- a local, git-ignored `BuildingPlacement.csproj.user` file:
+  ```xml
+  <Project>
+    <PropertyGroup>
+      <GameDir>C:\Program Files (x86)\Steam\steamapps\common\Nuclear Option</GameDir>
+    </PropertyGroup>
+  </Project>
+  ```
+
 ```powershell
 dotnet build -p:GameDir="C:\Program Files (x86)\Steam\steamapps\common\Nuclear Option" -c Release
 ```
 
-Output: `bin\Release\net472\BuildingPlacement.dll`
+Output: `bin\Release\net472\NuclearOptionBuilder.dll`
+
+Rebuild after game updates: the mod is compiled against the game's Unity and `Assembly-CSharp` assemblies, and a stale build can fail at runtime with `MissingMethodException`.
 
 ### Project Structure
 
